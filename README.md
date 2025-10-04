@@ -1,6 +1,6 @@
-# Hope Foundation - NPO Website
+# Heart to Hand Charitable Organisation - NPC Website
 
-A modern, responsive website for the Hope Foundation non-profit organization. This website showcases the organization's mission, programs, and provides easy ways for visitors to donate and volunteer.
+A modern, responsive website for Heart to Hand Charitable Organisation, a registered Non-Profit Company (NPC) and Public Benefit Organisation (PBO) operating in South Africa. This website showcases the organization's mission to restore dignity, revive hope, and rebuild futures through community-based interventions.
 
 ## 🌟 Features
 
@@ -20,12 +20,11 @@ A modern, responsive website for the Hope Foundation non-profit organization. Th
 
 ```
 npo/
-├── index.html              # Main HTML file
-├── css/
-│   └── styles.css         # All CSS styles and responsive design
-├── js/
-│   └── script.js          # JavaScript for interactivity
-├── images/                # Image assets (placeholder directory)
+├── index.html              # Main website page
+├── construction.html       # Coming soon/construction page
+├── styles.css             # All CSS styles and responsive design
+├── script.js              # JavaScript for interactivity
+├── images/                # Image assets directory
 ├── .github/
 │   └── copilot-instructions.md
 └── README.md
@@ -44,12 +43,15 @@ npo/
 - **Weights**: 300, 400, 500, 600, 700
 
 ### Key Sections
-1. **Hero Section**: Eye-catching introduction with impact statistics
-2. **About**: Mission statement and organizational values
-3. **Programs**: Three main program areas with detailed information
-4. **Volunteer**: Call-to-action for volunteer recruitment
-5. **Donate**: Interactive donation interface with impact messaging
-6. **Contact**: Contact information and inquiry form
+1. **Hero Section**: Eye-catching introduction with impact statistics (1.2M+ meals served)
+2. **About Us**: Legal standing, origin, and organizational information
+3. **Mission, Vision & Values**: Public benefit purposes and core values
+4. **Our Work**: Emergency relief, youth support, skills development, and family upliftment
+5. **Get Involved**: Volunteer, fundraise, partner, and supply donation opportunities
+6. **Donate**: Multiple donation methods including EFT and PayFast integration
+7. **Transparency**: Legal compliance, financial disclosure, and downloadable documents
+8. **News & Updates**: Latest stories and campaign updates
+9. **Contact**: Contact information and inquiry form
 
 ## 💻 Technologies Used
 
@@ -69,13 +71,13 @@ npo/
 4. **Update Contact Info**: Modify contact details in the footer and contact section
 5. **Add Logo**: Replace the text logo with your organization's logo
 
-### Key Areas to Update:
-- Organization name and mission statement
-- Program details and descriptions
-- Contact information
-- Social media links
-- Donation impact messages
-- Statistics in the hero section
+### Key Information:
+- **Organization**: Heart to Hand Charitable Organisation NPC
+- **Registration**: Registered NPC & PBO (Public Benefit Organisation)
+- **Contact**: admin@lightofhumanity.org.za | 087 164 8557
+- **Address**: 40 12th Street, Rusthof, Strand, Western Cape 7140
+- **Banking**: Al Baraka Bank (Account: 78600312384, Branch: 800000)
+- **Impact**: 1.2M+ meals served since 2023
 
 ## 📱 Responsive Breakpoints
 
@@ -88,10 +90,11 @@ npo/
 
 - **Mobile Navigation**: Hamburger menu for mobile devices
 - **Smooth Scrolling**: Navigation links smoothly scroll to sections
-- **Donation Calculator**: Interactive amount selection with impact messaging
+- **Donation Interface**: Interactive amount selection (R25-R500+) with impact messaging
+- **Multiple Payment Options**: EFT banking details and PayFast integration
 - **Contact Form**: Form validation and submission handling
-- **Scroll Animations**: Elements fade in as they come into view
-- **Progress Indicator**: Shows scroll progress at the top of the page
+- **Transparency Downloads**: Access to audited financials, MOI, and POPIA policy
+- **Construction Page**: Temporary landing page for upcoming launch
 
 ## 🚀 Performance Features
 
@@ -108,18 +111,22 @@ npo/
 - Edge (latest)
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
-## 📄 License
+## 🏛️ Legal Compliance
 
-This project is open source and available under the [MIT License](LICENSE).
+- **SARS TCS Certificate**: Issued and PBO-approved
+- **Companies Act 71 of 2008**: Full compliance
+- **Section 18A(1)(a) Tax Act**: Public benefit purposes aligned
+- **POPIA Compliance**: Privacy protections in place
+- **Section 30(3) Income Tax Act**: Non-distribution policy enforced
 
-## 🤝 Contributing
+## 📞 Contact & Support
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📞 Support
-
-If you need help customizing this website for your NPO, please feel free to reach out or create an issue in this repository.
+**Heart to Hand Charitable Organisation NPC**
+- **Email**: admin@lightofhumanity.org.za
+- **Phone**: 087 164 8557
+- **Address**: 40 12th Street, Rusthof, Strand, Western Cape 7140
+- **Office Hours**: Monday-Friday: 9:00 AM - 5:00 PM | Saturday: 10:00 AM - 2:00 PM
 
 ---
 
-**Made with ❤️ for non-profit organizations making a difference in the world.**
+**Site by Thapelo Selebedi | © 2025 Heart to Hand Charitable Organisation NPC. All rights reserved.**
